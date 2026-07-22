@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { site } from '../data/site'
 
 type FormState = {
@@ -130,6 +131,17 @@ export function ContactoPage() {
               placeholder="Material, medidas, si es fabricación o reparación…"
               required
             />
+          </label>
+          <label className="contact-form__consent">
+            <input type="checkbox" name="consent" required />
+            <span>
+              Autorizo el tratamiento de mis datos personales para atender esta
+              cotización, conforme a la{' '}
+              <Link to="/politica-de-datos">
+                Política de tratamiento de datos personales
+              </Link>
+              .
+            </span>
           </label>
           <button type="submit" className="btn btn--primary">
             Abrir WhatsApp

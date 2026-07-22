@@ -28,6 +28,10 @@ export function Footer() {
           </Link>
         </div>
       </div>
+      <div className="site-footer__legal">
+        <Link to="/politica-de-datos">Política de datos</Link>
+        <Link to="/terminos">Términos y condiciones</Link>
+      </div>
       <p className="site-footer__copy">
         © {new Date().getFullYear()} {site.name}. Trabajo industrial con oficio.
       </p>
