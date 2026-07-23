@@ -1,6 +1,6 @@
-# Taller JYI — Sitio web
+# Taller J&I — Sitio web
 
-Sitio web del **Servicio Técnico Industrial JYI** (torno, acero inoxidable y arreglos industriales), construido como Single Page Application con React, TypeScript y Vite.
+Sitio web del **Servicio Técnico Industrial J&I** (torno, acero inoxidable y arreglos industriales), construido como Single Page Application con React, TypeScript y Vite.
 
 ## Stack
 

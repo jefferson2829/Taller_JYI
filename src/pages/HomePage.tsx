@@ -20,7 +20,8 @@ export function HomePage() {
             Piezas que resisten el trabajo diario
           </p>
           <p className="hero__lead reveal reveal--delay-2">
-            Torno, acero inoxidable y arreglos industriales con más de{' '}
+            Torno, acero inoxidable,bronce,HD,plasticos,aceros especiales
+            y arreglos industriales con más de{' '}
             {site.owner.experienceYears} años de oficio.
           </p>
           <div className="hero__actions reveal reveal--delay-3">

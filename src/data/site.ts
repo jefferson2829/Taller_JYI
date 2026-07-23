@@ -3,7 +3,7 @@ export const site = {
    * Logo: archivo en frontend/public/logo.png
    */
   logo: '/logo.png',
-  name: 'Servicio Técnico Industrial JYI',
+  name: 'Servicio Técnico Industrial J&I',
   tagline: 'Mecanizado en acero inoxidable y arreglos industriales',
   description:
     'Taller industrial con torno y maquinaria especializada. Más de 25 años trabajando el acero inoxidable y resolviendo piezas a medida.',
@@ -13,7 +13,7 @@ export const site = {
    */
   heroImage: '/hero.png',
   owner: {
-    name: 'Servicio Técnico Industrial JYI',
+    name: 'Servicio Técnico Industrial J&I',
     experienceYears: 25,
     blurb:
       'Más de 25 años dedicados al oficio: torno, acero inoxidable y soluciones prácticas para quien necesita piezas que funcionen.',
@@ -101,14 +101,6 @@ export const products: Product[] = [
       'Recuperación y mantenimiento de ejes: torneado, ajuste y restauración de tolerancias.',
     image: '/catalog/mantenimiento-ejes.png',
     featured: true,
-  },
-  {
-    id: 'niveladores',
-    name: 'Niveladores',
-    category: 'fabricacion',
-    description:
-      'Niveladores mecanizados para asentar y nivelar equipos en taller o planta.',
-    image: '/catalog/niveladores.png',
   },
   {
     id: 'mecanizado-poleas',
