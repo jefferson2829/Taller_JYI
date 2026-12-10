@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo de piezas | Mecanizados en torno y acero inoxidable en Bucaramanga | Servicio Técnico Industrial J&I</title>
+<meta name="claude:search" content="Landing page for an industrial lathe and stainless-steel workshop. Light steel-grey design with cobalt blue accents, large extended headlines, stacked product cards with photos, a materials ticker, counters and a WhatsApp quote button. Spanish language.">
+<meta name="description" content="Taller de mecanizados en Bucaramanga: torno, acero inoxidable y arreglos industriales. Más de 25 años fabricando y reparando piezas a medida. Cotice por WhatsApp con una foto o un plano.">
+<meta name="theme-color" content="#f1f4f2">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..125,500..900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Servicio Técnico Industrial J&I","image":"https://servicotecnic0j.netlify.app/logo.png","telephone":"+573143122582","address":{"@type":"PostalAddress","streetAddress":"Calle 103 # 31-25, Diamante 1","addressLocality":"Bucaramanga","addressRegion":"Santander","addressCountry":"CO"},"openingHours":"Mo-Sa 07:00-18:00","areaServed":["Bucaramanga","Floridablanca","Girón","Piedecuesta"]}
+</script>
+<style>
+:root{
+  --paper:#f1f4f2;
+  --steel:#dde6e2;
+  --ink:#08130f;
+  --mid:#566660;
+  --cobalt:#0c8a6f;
+  --lime:#d4ff4d;
+  --deep:#06302a;
+  --cobalt-d:#086a55;
+  --wa:#25d366;
+  --line:rgba(8,19,15,.14);
+  --max:1240px;
+  --h:'Anybody',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--h);font-weight:800;font-stretch:118%;line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+section{padding:6.5rem 0}
+
+.btn{display:inline-flex;align-items:center;gap:.6rem;font:600 1.02rem 'Hanken Grotesk',sans-serif;padding:.95rem 1.6rem;border-radius:999px;text-decoration:none;min-height:52px;border:2px solid var(--ink);transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--cobalt);border-color:var(--cobalt)}
+.btn-ink:hover{color:#fff}
+.btn-wa{background:var(--wa);border-color:var(--wa);color:#042612}
+.btn-out:hover{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* barra */
+header.top{position:sticky;top:0;z-index:30;background:rgba(241,244,242,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+header.top img{height:42px;width:auto;border-radius:6px}
+header.top ul{display:flex;gap:2rem;list-style:none}
+header.top ul a{text-decoration:none;font-weight:500;color:var(--mid)}
+header.top ul a:hover{color:var(--ink)}
+header.top .btn{min-height:44px;padding:.6rem 1.2rem}
+
+/* hero */
+.hero{padding:3.5rem 0 4rem}
+.hero h1{font-size:clamp(2.9rem,9.2vw,8.4rem);max-width:13ch}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.w>span{display:inline-block;transform:translateY(110%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.08s + .1s)}
+@keyframes up{to{transform:none}}
+.hero .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:2rem;margin-top:2.2rem}
+.hero .lead{font-size:1.3rem;max-width:30rem;color:var(--mid)}
+.hero .lead b{color:var(--ink);font-weight:600}
+.rollline{font:700 clamp(1.4rem,3vw,2rem)/1.1 var(--h);font-stretch:112%;text-transform:uppercase;margin-bottom:1rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:baseline}
+.roll{display:inline-block;height:1.1em;overflow:hidden;color:var(--cobalt)}
+.roll-in{display:flex;flex-direction:column;animation:roll 9s cubic-bezier(.7,0,.2,1) infinite}
+.roll-in span{height:1.1em;line-height:1.1em;white-space:nowrap}
+@keyframes roll{0%,27%{transform:translateY(0)}33%,60%{transform:translateY(-1.1em)}66%,93%{transform:translateY(-2.2em)}100%{transform:translateY(-3.3em)}}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+
+.stage{position:relative;margin-top:3rem;border-radius:32px;overflow:hidden;aspect-ratio:21/9;background:#0b0e12}
+.stage img{width:100%;height:115%;object-fit:cover;will-change:transform}
+.stage .badge{position:absolute;right:clamp(1rem,4vw,3rem);bottom:clamp(1rem,4vw,3rem);width:clamp(110px,15vw,170px);aspect-ratio:1;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 20s linear infinite}
+.badge text{font:600 8.5px 'Hanken Grotesk';text-transform:uppercase;fill:var(--ink)}
+.badge b{font:800 clamp(2rem,4vw,3.2rem)/1 var(--h);font-stretch:118%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stage .tag{position:absolute;left:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);background:rgba(255,255,255,.92);color:var(--ink);padding:.5rem 1rem;border-radius:999px;font-weight:600;font-size:.95rem;display:flex;align-items:center;gap:.5rem}
+.tag i{width:9px;height:9px;border-radius:50%;background:#1fbf5a;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(31,191,90,0)}0%{box-shadow:0 0 0 0 rgba(31,191,90,.6)}}
+
+/* cinta */
+.marq{background:var(--ink);color:#fff;overflow:hidden;padding:1.2rem 0}
+.marq .track{display:flex;gap:2.5rem;width:max-content;animation:slide 32s linear infinite}
+.marq span{font:700 clamp(1.4rem,3vw,2.2rem) var(--h);font-stretch:118%;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:2.5rem}
+.marq span::after{content:"";width:14px;height:14px;background:var(--lime);transform:rotate(45deg)}
+.marq:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+h2{font-size:clamp(2.4rem,6.5vw,5.4rem)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:3rem}
+.head p{max-width:24rem;color:var(--mid)}
+
+/* tarjetas apiladas */
+.stack{display:grid;gap:0}
+.card{position:sticky;top:calc(86px + var(--n)*28px);display:grid;grid-template-columns:1fr 1.15fr;border-radius:32px;overflow:hidden;margin-bottom:2rem;min-height:clamp(340px,56vh,400px);box-shadow:0 -18px 40px -26px rgba(12,16,22,.35);transform-origin:50% 0;transition:transform .2s linear}
+.card:nth-child(1){--n:0;background:var(--steel)}
+.card:nth-child(2){--n:1;background:#fff}
+.card:nth-child(3){--n:2;background:var(--steel)}
+.card:nth-child(4){--n:3;background:#fff}
+.card .tx{padding:clamp(1.4rem,3vw,2.4rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.card h3{font-size:clamp(1.6rem,2.7vw,2.5rem);overflow-wrap:anywhere}
+.card p{color:var(--mid);max-width:25rem;margin-top:.7rem}
+.card .k{font:700 .95rem var(--h);font-stretch:112%;color:var(--cobalt);letter-spacing:.04em}
+.card .go{align-self:flex-start;display:inline-flex;align-items:center;gap:.7rem;font-weight:600;text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:.2rem}
+.card .go:hover{color:var(--cobalt);border-color:var(--cobalt)}
+.card .im{position:relative;display:grid;place-items:center;overflow:hidden;background:#fff}
+.card:nth-child(odd) .im{background:#fff}
+.card .im img{-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 100%);position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform .9s cubic-bezier(.2,.8,.2,1);padding:1rem}
+.card:hover .im img{transform:scale(1.06) rotate(-1.5deg)}
+
+/* servicios */
+.svc{border-top:2px solid var(--ink)}
+.svc .it{text-decoration:none;color:inherit;cursor:pointer;display:grid;grid-template-columns:.9fr 1.4fr auto;gap:2rem;align-items:center;padding:2rem 0;border-bottom:1px solid var(--line);transition:padding .3s,background .3s}
+.svc .it:hover{padding-left:1.2rem;padding-right:1.2rem;background:#fff}
+.svc h3{font-size:clamp(1.8rem,3.6vw,3rem)}
+.svc p{color:var(--mid);max-width:32rem}
+.svc .ar{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;transition:.3s}
+.svc .it:hover .ar{background:var(--cobalt);border-color:var(--cobalt);color:#fff;transform:rotate(-45deg)}
+
+/* números */
+.nums{background:var(--deep);color:#fff;border-radius:40px;margin:0 .6rem}
+.nums .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.nums b{color:var(--lime);display:block;font:800 clamp(3.4rem,8vw,6.6rem)/.9 var(--h);font-stretch:120%}
+.nums span{display:block;margin-top:.8rem;color:#a9cfc4}
+.nums .grid>div{border-top:1px solid rgba(255,255,255,.22);padding-top:1.4rem}
+
+/* proceso */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s;list-style:none}
+.flow li{counter-increment:s;background:#fff;border-radius:28px;padding:2rem;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s,background .4s,color .4s}
+.flow li:hover{transform:translateY(-8px);background:var(--cobalt);color:#fff}
+.flow li:hover span{color:#d3f2ea}
+.flow li::before{content:counter(s,decimal-leading-zero);font:800 4.4rem/1 var(--h);font-stretch:120%;opacity:.9}
+.flow strong{display:block;font:800 1.7rem/1 var(--h);font-stretch:115%;text-transform:uppercase;margin-bottom:.6rem}
+.flow span{color:var(--mid)}
+
+/* cta */
+.cta-big{padding:0 .6rem}
+.cta-big .box{background:var(--deep);color:#fff;border-radius:40px;padding:clamp(2.2rem,7vw,6rem) clamp(1.4rem,5vw,4rem);position:relative;overflow:hidden}
+.cta-big h2{color:var(--lime);font-size:clamp(2.6rem,8.2vw,7.4rem);max-width:12ch}
+.cta-big p{max-width:28rem;margin:1.6rem 0 2.2rem;font-size:1.2rem;color:#bfe0d6}
+.cta-big .btn-wa{font-size:1.15rem;padding:1.1rem 2rem}
+.cta-big .ring{position:absolute;right:-8%;top:-30%;width:min(60vw,560px);aspect-ratio:1;border:2px solid rgba(212,255,77,.28);border-radius:50%}
+.cta-big .ring::after{content:"";position:absolute;inset:14%;border:2px solid rgba(212,255,77,.2);border-radius:50%}
+
+/* contacto */
+.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:1.2rem}
+.ct .info{background:#fff;border-radius:28px;padding:2.2rem}
+.ct dl{display:grid;gap:1.4rem;margin:1.8rem 0 2rem}
+.ct dt{color:var(--mid);font-size:.92rem}
+.ct dd{font-size:1.2rem;font-weight:500}
+.ct dd a{text-underline-offset:3px}
+.ct iframe{width:100%;height:100%;min-height:400px;border:0;border-radius:28px;filter:grayscale(.6) contrast(1.05)}
+footer{padding:2rem 0 5.5rem;color:var(--mid);font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding-top:1.5rem}
+
+.fab{position:fixed;right:1rem;bottom:1rem;z-index:40;display:none;width:62px;height:62px;border-radius:50%;background:var(--wa);align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+.fab svg{width:32px;height:32px;fill:#042612}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== profundidad ===== */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(55vmax 42vmax at 92% -8%,rgba(12,138,111,.20),transparent 62%),
+  radial-gradient(48vmax 40vmax at -8% 38%,rgba(212,255,77,.26),transparent 62%),
+  radial-gradient(52vmax 42vmax at 85% 105%,rgba(12,138,111,.14),transparent 62%)}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.btn-wa{background:linear-gradient(180deg,#43e686,#1db557);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 28px -10px rgba(29,181,87,.8)}
+.btn-ink{background:linear-gradient(180deg,#1b2f27,#08130f);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 14px 28px -12px rgba(8,19,15,.7)}
+.btn-ink:hover{background:linear-gradient(180deg,#14a083,#0c8a6f)}
+.hero{position:relative;overflow:clip}
+.hero::before{content:"J&I";position:absolute;right:-2%;top:2%;font:800 clamp(11rem,34vw,31rem)/.8 var(--h);font-stretch:125%;color:transparent;-webkit-text-stroke:2px rgba(12,138,111,.16);letter-spacing:-.05em;pointer-events:none;transform:translateY(calc(var(--gy,0)*1px));user-select:none}
+.hero .wrap{position:relative}
+.stage-wrap{perspective:1400px;margin-top:3rem}
+.stage{margin-top:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 70px 110px -50px rgba(6,48,42,.75),0 30px 50px -30px rgba(8,19,15,.5),0 0 0 1px rgba(255,255,255,.5) inset}
+.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.22),transparent 35%,transparent 70%,rgba(212,255,77,.18))}
+.chip{position:absolute;z-index:2;padding:.55rem 1rem;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);color:#fff;font-weight:600;font-size:.95rem;box-shadow:0 18px 30px -14px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
+.chip b{display:block;font:800 1.15rem/1 var(--h);font-stretch:115%;text-transform:uppercase}
+.chip small{opacity:.85;font-size:.8rem}
+.chip.c1{left:5%;top:12%}
+.chip.c2{left:33%;top:6%;animation-delay:-2s}
+.chip.c3{right:6%;top:14%;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.marq{background:linear-gradient(90deg,var(--ink),#0d2a23 50%,var(--ink));box-shadow:0 24px 40px -24px rgba(8,19,15,.55)}
+.marq .track{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.card{box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 40px 70px -36px rgba(8,19,15,.55),0 14px 26px -14px rgba(8,19,15,.25)}
+.card:nth-child(odd){background:linear-gradient(135deg,#e9f1ed,#c9d9d2)}
+.card:nth-child(even){background:linear-gradient(135deg,#ffffff,#e8f0ec)}
+.card .im{background:radial-gradient(circle at 50% 38%,#ffffff 0%,#edf3f0 55%,#dce7e2 100%)}
+.card .im img{animation:float 6s ease-in-out infinite;mix-blend-mode:multiply;transition:scale .9s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1)}
+.card:nth-child(2) .im img{animation-delay:-1.5s}.card:nth-child(3) .im img{animation-delay:-3s}.card:nth-child(4) .im img{animation-delay:-4.5s}
+@keyframes float{50%{transform:translateY(-10px)}}
+.card:hover .im img{transform:none;scale:1.07;rotate:-1.5deg}
+.card .im::after{content:"";position:absolute;left:50%;bottom:7%;width:46%;height:16px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(8,19,15,.28),transparent);filter:blur(4px);animation:shadow 6s ease-in-out infinite}
+@keyframes shadow{50%{transform:translateX(-50%) scale(.82);opacity:.6}}
+.svc .it:hover{background:linear-gradient(90deg,#fff,rgba(255,255,255,.4));box-shadow:0 20px 40px -26px rgba(8,19,15,.4)}
+.nums{background:radial-gradient(60% 90% at 88% 0%,rgba(212,255,77,.25),transparent 60%),radial-gradient(55% 70% at 0% 100%,rgba(12,138,111,.55),transparent 60%),var(--deep);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 50px 90px -50px rgba(6,48,42,.9)}
+.nums b{text-shadow:0 0 36px rgba(212,255,77,.4)}
+.flow li{background:linear-gradient(165deg,#ffffff,#e6eeea);box-shadow:inset 0 1px 0 #fff,0 30px 50px -30px rgba(8,19,15,.4),0 10px 20px -12px rgba(8,19,15,.15)}
+.flow li::before{background:linear-gradient(180deg,var(--cobalt),var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
+.flow li:hover{background:linear-gradient(165deg,#13a082,#086a55);box-shadow:0 36px 60px -26px rgba(12,138,111,.7)}
+.flow li:hover::before{background:linear-gradient(180deg,#fff,var(--lime));-webkit-background-clip:text;background-clip:text}
+.cta-big .box{background:radial-gradient(70% 100% at 92% 0%,rgba(212,255,77,.32),transparent 60%),radial-gradient(60% 90% at 0% 100%,rgba(12,138,111,.75),transparent 60%),var(--deep);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 60px 100px -50px rgba(6,48,42,.9)}
+.ct .info{background:linear-gradient(165deg,#fff,#eaf1ee);box-shadow:inset 0 1px 0 #fff,0 40px 70px -40px rgba(8,19,15,.45)}
+.ct iframe{box-shadow:0 40px 70px -40px rgba(8,19,15,.45)}
+@media(max-width:900px){.stage-wrap{perspective:none}.chip.c2{display:none}.chip.c1{left:4%;top:5%}.chip.c3{right:4%;top:5%}.card .im::after{bottom:5%}}
+@media(prefers-reduced-motion:reduce){.chip,.card .im img,.card .im::after{animation:none}.stage{transition:none}}
+@media(max-width:900px){
+  section{padding:4rem 0}
+  header.top ul{display:none}
+  .fab{display:flex}
+  .card{position:relative;top:auto;grid-template-columns:1fr;min-height:0}
+  .card .im{aspect-ratio:1/1;order:-1;min-height:0}
+  .card .tx{gap:1.2rem}
+  .svc .it{grid-template-columns:1fr auto}
+  .svc .it p{grid-column:1/-1;order:3}
+  .nums .grid{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr}
+  .flow li{min-height:0;gap:1.5rem}
+  .ct{grid-template-columns:1fr}
+  .stage{aspect-ratio:4/5}
+  .stage img{object-position:68% center}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .w>span{animation:none;transform:none}
+  .roll-in,.marq .track,.badge svg,.tag i{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+
+/* proyectos */
+.pjs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pj{position:relative;display:flex;flex-direction:column;gap:.7rem;min-height:300px;padding:1.8rem;border-radius:28px;text-decoration:none;color:inherit;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(221,230,226,.7));border:1px solid rgba(8,19,15,.08);box-shadow:0 1px 0 #fff inset,0 18px 40px -22px rgba(6,48,42,.35);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,background .45s,color .45s}
+.pj::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-120%);transition:transform .9s}
+.pj:hover{transform:translateY(-8px);background:var(--deep);color:#fff;box-shadow:0 28px 50px -20px rgba(6,48,42,.55)}
+.pj:hover::after{transform:translateX(120%);opacity:.18}
+.pj .tg{align-self:flex-start;font:700 .72rem var(--h);letter-spacing:.1em;text-transform:uppercase;padding:.35rem .7rem;border-radius:99px;background:var(--lime);color:var(--ink)}
+.pj .ic{width:56px;height:56px;color:var(--cobalt);margin-top:.4rem;transition:transform .5s,color .4s}
+.pj:hover .ic{color:var(--lime);transform:rotate(-8deg) scale(1.1)}
+.pj h3{font:800 1.5rem/1.05 var(--h);font-stretch:112%;overflow-wrap:anywhere}
+.pj p{color:var(--mid);flex:1}
+.pj:hover p{color:#bfe0d6}
+.pj .cq{display:inline-flex;align-items:center;gap:.4rem;font-weight:700}
+.glassbar{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;margin-top:1.2rem;padding:1.6rem 2rem;border-radius:28px;background:rgba(255,255,255,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);box-shadow:0 18px 40px -24px rgba(6,48,42,.4)}
+.glassbar strong{display:block;font:800 1.4rem var(--h);font-stretch:112%}
+.glassbar span{color:var(--mid)}
+.pj:last-child{grid-column:1/-1;min-height:0}
+.pj:last-child p{max-width:46rem;flex:0}
+@media (max-width:900px){.pjs{grid-template-columns:1fr 1fr}.glassbar{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){.pjs{grid-template-columns:1fr}.pj:last-child{grid-column:auto}.pj{min-height:0}}
+.cps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.cp{position:relative;display:block;aspect-ratio:4/3;border-radius:28px;overflow:hidden;text-decoration:none;color:#fff;background:var(--deep);box-shadow:0 18px 40px -22px rgba(6,48,42,.5)}
+.cp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.cp:hover img{transform:scale(1.06)}
+.cb{position:absolute;inset:auto 0 0 0;display:flex;flex-direction:column;gap:.25rem;padding:3rem 1.4rem 1.3rem;background:linear-gradient(to top,rgba(6,48,42,.95),rgba(6,48,42,.6) 60%,transparent)}
+.cb strong{font:800 1.2rem var(--h);font-stretch:110%}
+.cb em{font-style:normal;font-size:.9rem;opacity:.85}
+.cb b{color:var(--lime);font-size:.9rem;margin-top:.3rem}
+
+@media (max-width:640px){.cps{grid-template-columns:1fr}}
+.pj .pi{display:block;width:calc(100% + 3.6rem);max-width:none;height:190px;object-fit:cover;margin:-1.8rem -1.8rem .3rem;background:#fff}.pj .pi~.ic{display:none}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.600L3 29l7.100-2.100c1.800 1 3.800 1.500 5.900 1.500 7 0 12.700-5.600 12.700-12.500S23 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.200 1.200 1.300-4-.3-.4a10 10 0 0 1-1.600-5.400C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.200S21.800 25.800 16 25.800zm5.800-7.500c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200s-.8 1-1 1.200c-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.4.300-.5.100-.2.100-.4 0-.6l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.600 5.800 5 .8.4 1.400.6 1.900.7.8.3 1.500.2 2.100.1.600-.1 1.900-.8 2.100-1.500.3-.8.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a href="index.html" aria-label="Inicio"><img src="logo.png" alt="Servicio Técnico Industrial J&I"></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="index.html#trabajos">Trabajos</a></li>
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+<li><a href="index.html#proceso">Cómo cotizar</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul></nav>
+    <a class="btn btn-ink" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20una%20pieza" target="_blank" rel="noopener"><svg fill="currentColor"><use href="#wa"/></svg>Cotizar</a>
+  </div>
+</header>
+
+<main>
+  <section id="catalogo" aria-labelledby="t-cat" style="padding-top:8rem">
+    <div class="wrap">
+      <div class="head reveal"><h2 id="t-cat">Catálogo</h2><p>Piezas hechas en nuestro taller. Casi todas sirven para varios usos: vidrio, barandas, maquinaria u obra. ¿Necesita otra medida o tiene un plano? Se la fabricamos. Imágenes de referencia de piezas del taller.</p></div>
+      <div class="cps reveal">
+        <a class="cp" href="https://wa.me/573143122582?text=Hola%2C%20vi%20en%20la%20p%C3%A1gina%3A%20Pasadores%20y%20platina%20en%20inox.%20Quiero%20cotizar%20algo%20as%C3%AD" target="_blank" rel="noopener"><img src="catalog/c1.jpg" alt="Pasadores y platina en inox" loading="lazy"><span class="cb"><strong>Pasadores y platina en inox</strong><em>Piezas torneadas con base plana y empaque de goma.</em><b>Cotizar algo así →</b></span></a>
+        <a class="cp" href="https://wa.me/573143122582?text=Hola%2C%20vi%20en%20la%20p%C3%A1gina%3A%20Herraje%20inox%20con%20base%20c%C3%B3nica.%20Quiero%20cotizar%20algo%20as%C3%AD" target="_blank" rel="noopener"><img src="catalog/c2.jpg" alt="Herraje inox con base cónica" loading="lazy"><span class="cb"><strong>Herraje inox con base cónica</strong><em>Fabricado por lote, acabado satinado.</em><b>Cotizar algo así →</b></span></a>
+        <a class="cp" href="https://wa.me/573143122582?text=Hola%2C%20vi%20en%20la%20p%C3%A1gina%3A%20Conos%20torneados.%20Quiero%20cotizar%20algo%20as%C3%AD" target="_blank" rel="noopener"><img src="catalog/c3.jpg" alt="Conos torneados" loading="lazy"><span class="cb"><strong>Conos torneados</strong><em>Serie de piezas iguales, con perforación central.</em><b>Cotizar algo así →</b></span></a>
+        <a class="cp" href="https://wa.me/573143122582?text=Hola%2C%20vi%20en%20la%20p%C3%A1gina%3A%20Pernos%20roscados.%20Quiero%20cotizar%20algo%20as%C3%AD" target="_blank" rel="noopener"><img src="catalog/c4.jpg" alt="Pernos roscados" loading="lazy"><span class="cb"><strong>Pernos roscados</strong><em>Rosca larga a medida, con cabeza y ranura.</em><b>Cotizar algo así →</b></span></a>
+      </div>
+      <div class="head reveal" id="proyectos" style="margin-top:5rem"><h2 id="t-proy">Proyectos<br>posibles</h2><p>Lo que fabricamos en acero inoxidable y para vidrio. Si no ve su idea, envíenos una foto o medidas y la revisamos.</p></div>
+      <div class="pjs reveal">
+        <a class="pj" data-t="Acero" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20un%20pasamanos%20en%20acero%20inoxidable" target="_blank" rel="noopener"><span class="tg">Acero</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20 L21 6M3 14 L21 0" /><path d="M5 22v-6M11 22v-10M17 22v-14"/></svg><h3>Pasamanos en acero inoxidable</h3><p>Para escaleras, balcones, terrazas y rampas. Tubo redondo o cuadrado, pulido o satinado.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+        <a class="pj" data-t="Vidrio" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20una%20baranda%20con%20vidrio" target="_blank" rel="noopener"><span class="tg">Vidrio + acero</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20M2 21h20"/><rect x="4" y="8" width="7" height="11" rx="1"/><rect x="13" y="8" width="7" height="11" rx="1"/></svg><h3>Barandas con vidrio</h3><p>Estructura en inoxidable lista para recibir vidrio templado. Se coordina con el instalador del vidrio.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+        <a class="pj" data-t="Vidrio" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20apoyos%20para%20vidrio" target="_blank" rel="noopener"><img class="pi" src="catalog/c2.jpg" alt="Apoyo para vidrio" loading="lazy"><span class="tg">Vidrio</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="9" rx="1"/><path d="M4 15h16M8 15v6M16 15v6M12 12v3"/></svg><h3>Apoyos para vidrio</h3><p>Soportes y herrajes que sostienen el vidrio en fachadas, divisiones, mesas y repisas.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+        <a class="pj" data-t="Vidrio" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20tapones%20para%20vidrio" target="_blank" rel="noopener"><span class="tg">Vidrio</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/></svg><h3>Tapones para vidrio</h3><p>Tapones y remates para perforaciones, pernos y separadores. Acabado limpio y sin filos.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+        <a class="pj" data-t="Acero" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20bases%20para%20postes" target="_blank" rel="noopener"><img class="pi" src="catalog/c3.jpg" alt="Bases y placas" loading="lazy"><span class="tg">Acero</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v10H9zM3 17h18v4H3z"/><path d="M6 17l3-4M18 17l-3-4"/></svg><h3>Bases y placas</h3><p>Bases para postes, placas de anclaje y bases niveladoras a la altura que necesite.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+        <a class="pj" data-t="Acero" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20un%20detalle%20en%20acero%20inoxidable" target="_blank" rel="noopener"><img class="pi" src="catalog/c4.jpg" alt="Detalles en inoxidable" loading="lazy"><span class="tg">Acero</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.5 7.5H22l-6 4.5 2.3 7.5L12 17l-6.3 4.5L8 14 2 9.5h7.5z"/></svg><h3>Detalles en inoxidable</h3><p>Remates, soportes, tapas y accesorios a medida que no se consiguen hechos.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+        <a class="pj" data-t="Vidrio" href="https://wa.me/573143122582?text=Hola%2C%20necesito%20una%20pieza%20a%20medida" target="_blank" rel="noopener"><img class="pi" src="catalog/c1.jpg" alt="Piezas a medida" loading="lazy"><span class="tg">Vidrio + torno</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="2"/><path d="M7 8v8M12 8v8M17 8v8"/></svg><h3>Piezas a medida</h3><p>Separadores, bujes, pernos y herrajes torneados según su muestra o plano.</p><span class="cq">Cotizar <svg width="18" height="18"><use href="#arrow"/></svg></span></a>
+      </div>
+      <div class="glassbar reveal"><div><strong>¿Es constructor o instalador?</strong><span>Fabricamos los herrajes y estructuras en acero que su obra necesita, con medidas exactas y entregas coordinadas.</span></div><a class="btn btn-wa" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20trabajar%20con%20ustedes" target="_blank" rel="noopener"><svg fill="currentColor"><use href="#wa"/></svg>Hablar con el taller</a></div>
+      <p class="reveal" style="margin-top:2rem"><a class="btn btn-ink" href="index.html">← Volver al inicio</a></p>
+    </div>
+  </section>
+
+
+
+</main>
+
+<footer><div class="wrap"><span>© Servicio Técnico Industrial J&amp;I</span><span>Bucaramanga, Colombia</span></div></footer>
+
+<a class="fab" href="https://wa.me/573143122582?text=Hola%2C%20quiero%20cotizar%20una%20pieza" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// aparece al hacer scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// contadores
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const el=e.target,to=+el.dataset.to,pre=el.dataset.pre||'';
+  if(still){el.textContent=pre+to;return}
+  const t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/1500,1);el.textContent=pre+Math.round(to*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('[data-to]').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
