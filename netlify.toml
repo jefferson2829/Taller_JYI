@@ -1,0 +1,21 @@
+# Sitio estático: se publica la carpeta landing/ sin build.
+[build]
+  publish = "landing"
+  command = "echo sitio estatico"
+
+[[redirects]]
+  from = "/historia"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/contacto"
+  to = "/#contacto"
+  status = 301
+[[redirects]]
+  from = "/terminos"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/politica-de-datos"
+  to = "/"
+  status = 301
